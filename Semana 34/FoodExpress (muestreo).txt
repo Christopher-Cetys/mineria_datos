@@ -1,0 +1,19 @@
+Pregunta 1:
+La caracteristica principal sobre los registros que si tienen registro, es que mientras mayor sea el tiempo de entrega, menor calificación le ponen los usuarios. Tambien que cuando el clima es ''lluvia'', en todos los datos se tiene una mala calificación.
+
+Para lo del sesgo, seria agarrar solo los datos que tienen una calificación no nula, ya que si tenemos en cuenta las que no tienen calificación, el algoritmo se podria confundir con dichos datos, a parte poner en 0 o cualquier otro dato, podría envenenar nuestro modelo, ya que las calificaciones de nuestros usuarios es una variable importante.
+
+
+
+Pregunta 2:
+Puede suceder el caso en el que al momento de extraer la muestra, no haya ningun dato de bicicleta, y que el algoritmo al final piense que como formas de transporte solo esten auto y moto.
+
+
+
+Pregunta 3:
+Para agarrar los datos de forma correcta, en este caso seria tener 85% de datos que sean con clima despejado, y el otro 15% con clima de lluvia, y asi evitamos que nuestro algoritmo piense que el unico clima que existe es el clima despejado a parte evitamos que nuestro muestreo este desbalanceado si usamos otro tipo de muestreo.
+
+De todas las muestras, 8500 de dichas muestras, tendrian el dato de clima despejado, mientras que los otros 1500 tendrian el dato de clima de lluvia.
+
+
+#PrompEngineer #FYP #parati #xyz

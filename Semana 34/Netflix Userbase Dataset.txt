@@ -1,0 +1,16 @@
+Caso A
+El paradigma es aprendizaje supervisado, ya que buscamos clasificar si va a cancelar o no
+El patrón será clasificación, ya que se dividirán en 2 grupos, si cancelara o no
+Las entradas serian la cantidad de horas vistas al mes, edad, dispositivo y genero favorito, mientras que la salida seria suscripción activa
+
+
+Caso B
+El paradigma es aprendizaje supervisado, ya que tenemos los datos de las horas consumidas al mes
+El patrón es regresión, ya que buscamos un valor numérico continuo.
+Las entradas son edad y dispositivo principal, mientras que la salida son las horas vistas al mes
+
+
+Caso C
+Es no supervisado, ya que no tenemos una salida
+El patrón es clustering, ya que es no supervisado y porque queremos agrupar distintos usuarios en grupos, maratonistas móviles o tv casual
+Las entradas serian el dispositivo principal y horas vistas al mes, pero no tiene ninguna salida, ya que es no supervisado
