@@ -73,7 +73,6 @@ feature engineering, reglas de asociacion, clusterizacion y analisis de grafos.
 - Scikit-Learn
 - NetworkX
 - Matplotlib y Seaborn
-- SQL y conceptos OLAP
 - Archivos CSV, JSON, TXT y PDF
 
 ## Reproduccion
